@@ -1,6 +1,6 @@
 {
   "repository": "quer3q/ampr-emu-ng",
-  "tag": "v0.5.2",
-  "sha": "ae5e1d1ec6834a4bdc8daf8f9990292f093db0fb",
+  "tag": "v0.5.3",
+  "sha": "97ccaf538ad44de5f70abe993f66d802aa90134d",
   "release_asset": "libSceAmpr-debug.sprx"
 }
